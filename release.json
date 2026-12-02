@@ -2,9 +2,9 @@
   "format": "ap-frq-site-v1",
   "appId": "apcsa_frq",
   "version": "1.0.1",
-  "builtAt": "2026-11-27T23:54:23.000Z",
-  "htmlSha256": "26ff9aac8b9dd9f779382970076284ff7ba02bfa457464eb727ef16db07b7720",
-  "offlineZipSha256": "20a66e925890c7ec5f2866927b8bf94bd7c2e3fdf8d7297d9ab2d9a1f1ce2033",
+  "builtAt": "2026-12-02T22:58:28.000Z",
+  "htmlSha256": "61b9e0e07a243e8ebd3dc19b328f64b8c0b097d1a4f246fdce1363699f8ce386",
+  "offlineZipSha256": "296f7f88318a1ab42899bd0c9774872854a078b85460031c3a045331b3df749c",
   "offlineHtml": "ap-frq.html",
   "siteFiles": [
     ".nojekyll",
